@@ -32,3 +32,6 @@
 
 
 ・・一部分でしかない？
+
+
+・・[開発状況](https://tgws.plus/diary/?category=funyak)？
